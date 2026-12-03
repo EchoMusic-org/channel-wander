@@ -82,21 +82,28 @@ export default async function (ctx) {
     .home-feature-row {
       grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
     }
+    /* 卡片必须与主程序 .home-feature-card 用同一套语义 token：
+       --content-panel-bg 是随主题/自定义背景变化的半透明面板底色，
+       写死 --color-bg-elevated（不透明）会在自定义软件背景时变成纯白块。 */
     .cw-feature-card {
       display: flex;
       align-items: center;
       gap: 14px;
       height: 72px;
       padding: 0 18px;
-      border-radius: 16px;
-      background: var(--color-bg-elevated);
-      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-card);
+      background: var(--content-panel-bg);
+      border: 1px solid var(--content-panel-border);
       cursor: pointer;
+      transition: transform var(--motion-duration-fast) var(--motion-ease-standard);
+    }
+    .cw-feature-card:hover {
+      transform: translateY(-1px);
     }
     .cw-feature-card .feature-icon {
       width: 44px;
       height: 44px;
-      border-radius: 12px;
+      border-radius: var(--radius-media);
       display: flex;
       align-items: center;
       justify-content: center;
@@ -124,17 +131,17 @@ export default async function (ctx) {
     .cw-feature-card .feature-sub {
       font-size: 12px;
       font-weight: 500;
-      color: color-mix(in srgb, var(--color-text-main) 60%, transparent);
+      color: var(--color-text-secondary);
     }
     .cw-feature-card .feature-action {
       width: 30px;
       height: 30px;
-      border-radius: 10px;
+      border-radius: var(--radius-control);
       display: flex;
       align-items: center;
       justify-content: center;
       background: color-mix(in srgb, var(--color-primary) 12%, transparent);
-      color: var(--color-primary);
+      color: var(--color-primary-text);
       cursor: pointer;
       flex-shrink: 0;
     }
