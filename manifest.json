@@ -6,9 +6,9 @@
   "author": "xiaotian2333",
   "main": "index.js",
   "path": "",
-  "repo": "https://github.com/xiaotian2333/EchoMusic-channel-wander",
-  "homepage": "https://github.com/xiaotian2333/EchoMusic-channel-wander",
-  "downloadUrl": "https://github.com/xiaotian2333/EchoMusic-channel-wander/archive/refs/heads/main.zip",
+  "repo": "https://github.com/EchoMusic-org/channel-wander",
+  "homepage": "https://github.com/EchoMusic-org/channel-wander",
+  "downloadUrl": "https://github.com/EchoMusic-org/channel-wander/archive/refs/heads/main.zip",
   "tags": [
     "wander"
   ],
