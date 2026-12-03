@@ -1,7 +1,7 @@
 {
   "id": "channel-wander",
   "name": "频道漫游",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "频道漫游，无限发现音乐",
   "author": "xiaotian2333",
   "main": "index.js",
